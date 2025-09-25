@@ -9,13 +9,13 @@ body {
 .logo-row {
     display: flex;
     align-items: center;
-    justify-content: center; /* center row */
+    justify-content: center;
     gap: 12px;
     margin-bottom: 10px;
 }
 
 .logo {
-    width: 60px; /* adjust as needed */
+    width: 60px;
     height: auto;
 }
 
@@ -28,7 +28,7 @@ body {
 
 .main-title { 
     text-align: center; 
-    margin: 0 0 25px 0;
+    margin: 0 0 40px 0;
 }
 
 .question { 
@@ -73,9 +73,14 @@ tr:hover {
     width: 60%; 
 }
 
-/* Button Styling */
+/* Label + Button Inline */
+.respuesta-label {
+    color: red;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
 .toggle-btn { 
-    margin-bottom: 8px; 
     padding: 6px 12px; 
     background: #007bff; 
     color: white; 
@@ -84,6 +89,7 @@ tr:hover {
     border-radius: 5px;
     font-size: 0.9em;
     transition: background 0.2s ease-in-out;
+    vertical-align: middle;
 }
 .toggle-btn:hover {
     background: #0056b3;
@@ -128,7 +134,8 @@ tr:hover {
         width: 100%; 
     }
     .toggle-btn {
-        width: 100%;
+        margin-top: 6px;
+        width: auto;
     }
     /* Stack logo + text vertically on small screens */
     .logo-row {
